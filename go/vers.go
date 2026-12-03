@@ -18,6 +18,9 @@ type PayhipResponse struct {
 		BuyerEmail  string    `json:"buyer_email"`
 		Uses        int       `json:"uses"`
 		Date        time.Time `json:"date"`
+		VariantID   string    `json:"variant_id"`
+		VariantName string    `json:"variant_name"`
+		ProductName string    `json:"product_name"`
 	} `json:"data"`
 }
 
